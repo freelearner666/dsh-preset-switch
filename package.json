@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "description": "Switch an agent preset at any time, even after a session has started; the next turn runs under the chosen preset.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/freelearner666/dsh-preset-switch.git"
+  },
+  "homepage": "https://github.com/freelearner666/dsh-preset-switch#readme",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
