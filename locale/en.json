@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Preset switch",
+    "description": "Switch a session's agent preset at any time; the next turn runs under the chosen preset."
+  }
+}

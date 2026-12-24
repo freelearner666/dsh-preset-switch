@@ -1,0 +1,4 @@
+# dsh-preset-switch bundle patch: mounts the host plugin row.
+- insert:
+    - id: preset-switch
+      name: 'dsh-preset-switch'
