@@ -4,6 +4,12 @@ A DeepSeek Harness (dsh) bundle plugin that lets you switch a session's agent
 preset after the session has already started. The next turn runs under the
 newly chosen preset.
 
+## Screenshots
+
+![Preset picker in the session header](assets/screenshots/01-preset-switcher.png)
+
+![The switch takes effect from the next turn](assets/screenshots/02-next-turn.png)
+
 ## What it does
 
 By default a session fixes its agent preset once a turn has started under the
